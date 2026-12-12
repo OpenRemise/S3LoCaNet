@@ -27792,7 +27792,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+		(property "Footprint" "OpenRemise:VSSOP-8_2.3x2mm_P0.5mm"
 			(at 161.29 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -29005,7 +29005,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+		(property "Footprint" "OpenRemise:VSSOP-8_2.3x2mm_P0.5mm"
 			(at 161.29 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -30078,7 +30078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+		(property "Footprint" "OpenRemise:VSSOP-8_2.3x2mm_P0.5mm"
 			(at 204.47 179.07 0)
 			(hide yes)
 			(show_name no)
